@@ -1,0 +1,12 @@
+# Só o PostgreSQL de desenvolvimento. Usuário e senha abaixo são para uso local.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: assinatura
+      POSTGRES_PASSWORD: assinatura_dev
+      POSTGRES_DB: assinatura
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+volumes:
+  pgdata:
